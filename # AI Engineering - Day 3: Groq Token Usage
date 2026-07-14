@@ -1,0 +1,8 @@
+This project demonstrates how to:
+
+- Connect to the Groq API using Python
+- Securely load API keys with python-dotenv
+- Send prompts using the Groq SDK
+- Use system prompts to guide model behavior
+- Track prompt, completion, and total token usage
+- Build a simple LLM interaction workflow
